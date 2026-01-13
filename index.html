@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Świat Książek - Gatunki Literackie</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f0f2f5;
+            color: #2c3e50;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        nav {
+            background: #2c3e50;
+            padding: 15px;
+            text-align: center;
+            position: sticky; /* Poprawione na position: sticky */
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #fdbb2d;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #b21f1f;
+            border-bottom: 2px solid #fdbb2d;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .btn {
+            margin-top: auto;
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2c3e50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #34495e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Witajcie na stronie poświęconej książkom z różnych dziedzin</h1>
+</header>
+
+<nav>
+    <a href="historyczna.html">Literatura Historyczna</a>
+    <a href="piekna.html">Literatura Piękna</a>
+    <a href="faktu.html">Literatura Faktu</a>
+    <a href="zagraniczna.html">Literatura Zagraniczna</a>
+    <a href="polska.html">Literatura Polska</a>
+</nav>
+
+<div class="container">
+    <div class="grid">
+        
+        <div class="card" id="historyczna">
+            <h2>Literatura Historyczna</h2>
+            <p>Przenieś się w czasie dzięki rzetelnym opracowaniom oraz powieściom osadzonym w minionych epokach. Poznaj losy królów, żołnierzy i zwykłych ludzi.</p>
+            <a href="historyczna.html" class="btn">Dowiedz się więcej</a>
+        </div>
+
+        <div class="card" id="piekna">
+            <h2>Literatura Piękna</h2>
+            <p>Dzieła o wysokich walorach artystycznych, skupiające się na głębi ludzkich przeżyć, języku i estetyce. Klasyka i współczesność.</p>
+            <a href="piekna.html" class="btn">Dowiedz się więcej</a>
+        </div>
+
+        <div class="card" id="faktu">
+            <h2>Literatura Faktu</h2>
+            <p>Reportaże, dzienniki i wspomnienia. Prawdziwe historie, które wydarzyły się naprawdę, opowiedziane przez świadków i badaczy.</p>
+            <a href="faktu.html" class="btn">Dowiedz się więcej</a>
+        </div>
+
+        <div class="card" id="zagraniczna">
+            <h2>Literatura Zagraniczna</h2>
+            <p>Przekłady najwybitniejszych dzieł autorów z całego świata. Odkryj inne kultury i perspektywy poprzez światowe bestsellery.</p>
+            <a href="zagraniczna.html" class="btn">Dowiedz się więcej</a>
+        </div>
+
+        <div class="card" id="polska">
+            <h2>Literatura Polska</h2>
+            <p>Od Reja i Kochanowskiego po współczesnych noblistów. Nasze dziedzictwo narodowe i najnowsze trendy w rodzimej twórczości.</p>
+            <a href="polska.html" class="btn">Dowiedz się więcej</a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Świat Literatury - Twoje źródło wiedzy o książkach</p>
+</footer>
+
+</body>
+</html>
